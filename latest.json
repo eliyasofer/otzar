@@ -1,23 +1,23 @@
 {
- "ver": "1.5.78",
+ "ver": "1.5.79",
  "date": "20.12.2026",
- "otzup": "otzar-update-1.5.78.otzup",
+ "otzup": "otzar-update-1.5.79.otzup",
  "notes": [
   "הוסר כפתור טעינת קובץ רישיון (התוכנה חינמית)",
-  "מדריכים מעודכנים: ללא פרטים טכניים, עם צילומי מסך עדכניים",
-  "בהתקנה החדשה נשמרים פחות גיבויים אוטומטיים"
+  "לשונית גיבוי וגרסה מסודרת מחדש",
+  "מדריכים מעודכנים: ללא פרטים טכניים, עם צילומי מסך עדכניים"
  ],
  "files": {
   "exe": {
-   "url": "https://github.com/eliyasofer/otzar/releases/download/v1.5.78/Otzar-Setup-1.5.78.exe",
+   "url": "https://github.com/eliyasofer/otzar/releases/download/v1.5.79/Otzar-Setup-1.5.79.exe",
    "size": "80.6 MB"
   },
   "apk": {
-   "url": "https://github.com/eliyasofer/otzar/releases/download/v1.5.78/Otzar-Tablet-1.5.78.apk",
+   "url": "https://github.com/eliyasofer/otzar/releases/download/v1.5.79/Otzar-Tablet-1.5.79.apk",
    "size": "0.8 MB"
   },
   "otzup": {
-   "url": "otzar-update-1.5.78.otzup",
+   "url": "otzar-update-1.5.79.otzup",
    "size": "1.6 MB"
   }
  },
